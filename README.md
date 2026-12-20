@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **Tsukuri moved to [github.com/Sumizuri/Tsukuri](https://github.com/Sumizuri/Tsukuri).** New code, issues and releases happen there. This copy stays so older links keep working.
+
 # Tsukuri
 
 Tsukuri is a desktop app for making and testing sources in the Inkstone format.
